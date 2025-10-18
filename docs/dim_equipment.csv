@@ -1,0 +1,101 @@
+id,equipment_name,equipment_type,location,manufacturer,install_date
+1,Machine_1,Ellipsis,New Eric,Collins-Patton,2025-06-13
+2,Machine_2,Ellipsis,East Mckenzie,Holt-Austin,2022-03-31
+3,Machine_3,Ellipsis,Davisbury,Brown Inc,2023-12-03
+4,Machine_4,Ellipsis,Robertland,Palmer Ltd,2025-03-05
+5,Machine_5,Ellipsis,Port Cynthiaview,Adams and Sons,2023-06-06
+6,Machine_6,Ellipsis,East Amyview,"Oconnell, Martinez and Huber",2023-03-14
+7,Machine_7,Ellipsis,South Claudia,"Griffith, Crawford and Chavez",2021-10-01
+8,Machine_8,Ellipsis,Jacobside,Hall-Gibson,2023-05-01
+9,Machine_9,Ellipsis,Mcdonaldberg,Byrd Inc,2024-05-31
+10,Machine_10,Ellipsis,Millerville,White-Long,2020-12-07
+11,Machine_11,Ellipsis,West Robert,"Goodman, Davis and Meyers",2021-10-24
+12,Machine_12,Ellipsis,Thompsonport,Macias Ltd,2025-03-22
+13,Machine_13,Ellipsis,West Jennifer,Williams-Leblanc,2023-04-19
+14,Machine_14,Ellipsis,Foxton,"Clay, Hanson and Moreno",2024-08-03
+15,Machine_15,Ellipsis,Williamston,"Hull, Vargas and Barnes",2023-10-19
+16,Machine_16,Ellipsis,Port Natasha,"Ward, Levine and Sparks",2023-11-10
+17,Machine_17,Ellipsis,South Carlatown,Galvan-Moody,2021-06-01
+18,Machine_18,Ellipsis,North Jameshaven,Bishop-Lopez,2022-03-24
+19,Machine_19,Ellipsis,Greenside,Griffin-Young,2020-12-09
+20,Machine_20,Ellipsis,Chrisstad,Garza-Lucero,2022-08-20
+21,Machine_21,Ellipsis,Courtneyfort,"Neal, Adams and Kidd",2024-03-24
+22,Machine_22,Ellipsis,Lake Kristinahaven,Fuller-Wallace,2023-04-05
+23,Machine_23,Ellipsis,Caldwellborough,Dawson-Lopez,2021-03-07
+24,Machine_24,Ellipsis,Sarahfort,Carroll Inc,2022-01-26
+25,Machine_25,Ellipsis,Crystalmouth,"Lawrence, Henson and Oneill",2021-11-22
+26,Machine_26,Ellipsis,North Elizabeth,Jensen Inc,2021-08-11
+27,Machine_27,Ellipsis,Marissaside,Rivera Ltd,2022-12-23
+28,Machine_28,Ellipsis,Mathewport,Trevino-Woods,2025-04-08
+29,Machine_29,Ellipsis,North Mikaylashire,Todd and Sons,2023-08-31
+30,Machine_30,Ellipsis,Perkinsmouth,"Robinson, Mercer and Solomon",2024-01-26
+31,Machine_31,Ellipsis,Port Melissa,Holloway-Smith,2022-05-14
+32,Machine_32,Ellipsis,Jonesborough,"Baker, Sims and Barker",2021-08-27
+33,Machine_33,Ellipsis,Samuelside,"Williams, Austin and Mills",2020-11-28
+34,Machine_34,Ellipsis,Lewischester,Gomez Ltd,2021-08-08
+35,Machine_35,Ellipsis,South Lucas,"Harris, Collins and Shelton",2021-01-25
+36,Machine_36,Ellipsis,Smithland,Lee-Cohen,2020-11-26
+37,Machine_37,Ellipsis,South Richard,Briggs LLC,2021-07-06
+38,Machine_38,Ellipsis,Allenside,Reed LLC,2021-09-15
+39,Machine_39,Ellipsis,East Patriciaview,Diaz-Kaiser,2024-11-04
+40,Machine_40,Ellipsis,Villegaschester,Clark-Bowers,2023-04-14
+41,Machine_41,Ellipsis,Karenport,Bailey-Carter,2023-03-10
+42,Machine_42,Ellipsis,West Phillip,Hawkins-Houston,2024-04-14
+43,Machine_43,Ellipsis,Port Larryland,Avila and Sons,2023-01-07
+44,Machine_44,Ellipsis,Port Richard,"Rivers, Mcdaniel and Ward",2021-09-21
+45,Machine_45,Ellipsis,North Aaron,Watkins Ltd,2021-02-06
+46,Machine_46,Ellipsis,New Richard,"Miller, Gonzalez and Barnes",2023-04-23
+47,Machine_47,Ellipsis,East Danielle,"Taylor, Dunlap and Rasmussen",2023-06-27
+48,Machine_48,Ellipsis,Cynthiatown,"Meyer, Bell and Jordan",2021-08-20
+49,Machine_49,Ellipsis,New Jennifer,"Hester, Moore and Moreno",2025-02-14
+50,Machine_50,Ellipsis,Glovershire,Lee-Alexander,2024-05-02
+51,Machine_51,Ellipsis,Meltonborough,Young-Adams,2021-08-16
+52,Machine_52,Ellipsis,Henrystad,Carter and Sons,2023-10-13
+53,Machine_53,Ellipsis,Robersonstad,"Stanley, Lewis and Walker",2022-05-14
+54,Machine_54,Ellipsis,West Paulview,"Turner, Thompson and Garrett",2023-08-28
+55,Machine_55,Ellipsis,Smithbury,"Meza, Martin and Dunn",2022-01-09
+56,Machine_56,Ellipsis,Jeffreyfort,Parks-Mcdowell,2023-11-28
+57,Machine_57,Ellipsis,Deanport,Fernandez-Walter,2021-08-29
+58,Machine_58,Ellipsis,Moralesside,"Lynch, Mills and Richardson",2024-11-06
+59,Machine_59,Ellipsis,North Williammouth,"Leblanc, Nelson and Padilla",2022-10-07
+60,Machine_60,Ellipsis,Reynoldsmouth,Moore and Sons,2023-07-15
+61,Machine_61,Ellipsis,North Michaelbury,"Walker, Crawford and Johnson",2022-03-11
+62,Machine_62,Ellipsis,East Leah,Gallegos PLC,2022-06-01
+63,Machine_63,Ellipsis,New Samuel,"Berry, Leonard and Wilson",2025-01-06
+64,Machine_64,Ellipsis,East Ricardo,Kramer-Hanson,2021-03-05
+65,Machine_65,Ellipsis,East Lee,Robinson PLC,2022-01-10
+66,Machine_66,Ellipsis,Christopherton,Dalton-Carpenter,2025-06-26
+67,Machine_67,Ellipsis,New Davidmouth,"Livingston, Wilson and Arias",2024-03-28
+68,Machine_68,Ellipsis,Arthurshire,Keller-Dixon,2022-08-14
+69,Machine_69,Ellipsis,Tatemouth,"Clark, Whitehead and Goodwin",2025-10-14
+70,Machine_70,Ellipsis,Port Curtismouth,"Clark, Wright and Logan",2023-01-19
+71,Machine_71,Ellipsis,West Jay,Hopkins Group,2022-03-14
+72,Machine_72,Ellipsis,North Jaclyn,Church-Johnson,2022-12-19
+73,Machine_73,Ellipsis,Mariafurt,Miller LLC,2024-11-02
+74,Machine_74,Ellipsis,Perezstad,Wagner-Clark,2025-09-11
+75,Machine_75,Ellipsis,Butlerport,Jones LLC,2024-08-26
+76,Machine_76,Ellipsis,Angelastad,Yates-Gomez,2022-11-17
+77,Machine_77,Ellipsis,Garyside,Daniels-Morrison,2022-12-02
+78,Machine_78,Ellipsis,New Jeffrey,Edwards-Rowe,2022-11-26
+79,Machine_79,Ellipsis,East Michael,Fritz-Moreno,2022-10-31
+80,Machine_80,Ellipsis,Nicholasland,"Mcdaniel, Haas and Sherman",2021-11-16
+81,Machine_81,Ellipsis,Hintonville,Jackson-Long,2024-09-22
+82,Machine_82,Ellipsis,South Kyleside,Lopez PLC,2024-12-14
+83,Machine_83,Ellipsis,Olivialand,Rivas LLC,2021-03-07
+84,Machine_84,Ellipsis,Amandamouth,Wilson Inc,2021-01-08
+85,Machine_85,Ellipsis,New Brianborough,Powell and Sons,2020-10-26
+86,Machine_86,Ellipsis,Johnside,Robinson-Brown,2023-01-18
+87,Machine_87,Ellipsis,Hartmanburgh,"Carroll, Johnson and Martin",2021-02-24
+88,Machine_88,Ellipsis,New Richardfurt,"Hamilton, Parrish and Hutchinson",2024-02-11
+89,Machine_89,Ellipsis,Port Nicholas,James Group,2022-08-22
+90,Machine_90,Ellipsis,Ericabury,"Martinez, Schneider and Wells",2023-03-28
+91,Machine_91,Ellipsis,Port Jeffrey,Mcclain LLC,2022-09-14
+92,Machine_92,Ellipsis,Michaelport,Henderson-Hunter,2023-07-24
+93,Machine_93,Ellipsis,North Andrewburgh,Potts Group,2021-11-08
+94,Machine_94,Ellipsis,North Donnatown,Martinez Inc,2022-03-27
+95,Machine_95,Ellipsis,Lake Arthur,Carson-Holder,2023-02-24
+96,Machine_96,Ellipsis,Jacquelinechester,"Wiggins, Booth and Golden",2025-08-03
+97,Machine_97,Ellipsis,Port Davidport,Wilson-Hill,2022-03-16
+98,Machine_98,Ellipsis,West Patrick,Bruce-Lopez,2020-12-26
+99,Machine_99,Ellipsis,Barbaraside,Ortiz Group,2024-03-26
+100,Machine_100,Ellipsis,West Christophermouth,"Tucker, Benjamin and Cain",2025-01-09

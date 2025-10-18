@@ -1,0 +1,41 @@
+{
+  "feature_columns": [
+    "mtbf_hours",
+    "mtbf_hours_lag_1",
+    "mtbf_hours_roll_mean_3",
+    "mtbf_roll_std_7",
+    "mtbf_pct_change_3",
+    "mtbf_diff_1",
+    "downtime_hours",
+    "downtime_hours_lag_1",
+    "downtime_roll_mean_3",
+    "downtime_roll_std_7",
+    "spare_parts_used",
+    "spare_parts_requested",
+    "spare_parts_per_failure_30d",
+    "num_failures_30d",
+    "is_maintenance_corrective",
+    "is_maintenance_preventive",
+    "mtbf_below_100_recent",
+    "status_live",
+    "status_idle",
+    "status_out_of_service",
+    "day_of_week",
+    "month",
+    "is_weekend",
+    "mtbf_hours_missing",
+    "downtime_hours_missing"
+  ],
+  "best_params": {
+    "rf__n_estimators": 400,
+    "rf__min_samples_split": 2,
+    "rf__min_samples_leaf": 1,
+    "rf__max_features": "sqrt",
+    "rf__max_depth": 20,
+    "rf__bootstrap": true
+  },
+  "accuracy": 0.9923076923076923,
+  "f1_score": 0.9811320754716981,
+  "rows_train": 858,
+  "last_trained_at": "2025-10-16T16:42:58.174873"
+}

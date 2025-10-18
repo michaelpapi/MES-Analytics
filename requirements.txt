@@ -1,0 +1,10 @@
+sqlalchemy
+pandas
+scikit-learn
+joblib
+skl2onnx
+onnxruntime 
+plotly            
+streamlit        
+numpy
+
